@@ -1,10 +1,10 @@
-## I'm keeping my old project's Abstract AND initial update for prosperity's sake. However, this has NOTHING to do with my current project, so it can for all intents and purposes be ignored.
+## NOTE: I'm keeping my old project's Abstract AND initial update for prosperity's sake. However, this has NOTHING to do with my current project, so it can for all intents and purposes be ignored.
 
-#Abstract
+# Abstract
 
 This project by Luke Hoffman is a video game created in Unity. The game is a Tower Offense game, where the player sends hordes of enemies to attack an objective guarded by AI Controlled Turrets.
 
-##September 26, 2017
+## September 26, 2017
 
 As cliché as this will sound, especially after forewarnings, there was research being done on the game for the first week of the year, mainly looking at the Tower Defense minigames found in Warcraft 3, the video game Defense Grid, and the video game Anomaly: Warzone Earth for some inspiration as to how I want to tackle a Tower Offense game. This lead to some procrastination and the inevitable "I'm biting off more than I can chew" for my project, as I tried to go big and instead had a mess of work.
 
